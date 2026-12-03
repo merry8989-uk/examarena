@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-04",
+  "count": 140,
+  "source": "bank",
+  "topic": "Business Studies & Management Concepts",
+  "subjects": 27,
+  "provider": "sarvam",
+  "generatedAt": "2026-12-03T19:54:13.555Z"
+ },
+ {
   "date": "2026-12-02",
   "count": 140,
   "source": "bank",
