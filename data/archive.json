@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-05",
+  "count": 140,
+  "source": "bank",
+  "topic": "Economics — Micro & Macro Mix",
+  "subjects": 27,
+  "provider": "sarvam",
+  "generatedAt": "2026-12-05T01:16:53.788Z"
+ },
+ {
   "date": "2026-12-04",
   "count": 140,
   "source": "bank",
