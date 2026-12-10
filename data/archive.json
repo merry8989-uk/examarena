@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-10",
+  "count": 140,
+  "source": "bank",
+  "topic": "Political Science & Public Administration",
+  "subjects": 27,
+  "provider": "sarvam",
+  "generatedAt": "2026-12-10T07:53:27.998Z"
+ },
+ {
   "date": "2026-12-09",
   "count": 140,
   "source": "bank",
