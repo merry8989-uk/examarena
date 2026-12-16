@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-16",
+  "count": 140,
+  "source": "bank",
+  "topic": "Indian Economy — Budget, Banking & Inflation",
+  "subjects": 27,
+  "provider": "sarvam",
+  "generatedAt": "2026-12-16T08:49:00.289Z"
+ },
+ {
   "date": "2026-12-15",
   "count": 140,
   "source": "bank",
