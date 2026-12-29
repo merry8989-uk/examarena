@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-29",
+  "count": 140,
+  "source": "bank",
+  "topic": "Current Affairs & Government Schemes",
+  "subjects": 27,
+  "provider": "sarvam",
+  "generatedAt": "2026-12-29T02:05:41.553Z"
+ },
+ {
   "date": "2026-12-28",
   "count": 140,
   "source": "bank",
