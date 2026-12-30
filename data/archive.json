@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-31",
+  "count": 140,
+  "source": "bank",
+  "topic": "Sociology & Social Issues",
+  "subjects": 27,
+  "provider": "sarvam",
+  "generatedAt": "2026-12-30T23:56:57.204Z"
+ },
+ {
   "date": "2026-12-30",
   "count": 140,
   "source": "bank",
